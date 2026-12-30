@@ -6,22 +6,21 @@ redirect_from:
   - /about/
   - /about.html
 ---
-### Health, Monetary Economics & Finance, and Agriculture (HMFA)
+<h3 style="margin-top: -15px; margin-bottom: 20px;">Health, Monetary Economics & Finance, and Agriculture (HMFA)</h3>
+
 <div style="text-align: justify;" markdown="1">
   
-
-
 Clement Onyekachi Ugwu, preferably called Jamesclement, is an Abuja-based economist, quantitative analyst and early-career interdisciplinary researcher working across Health, Monetary Economics & Finance, and Agriculture. Supported by methodological expertise in applied econometrics (panel-data, time-series and survival analysis), evidence synthesis (systematic reviews and meta-analysis), and statistical, predictive and financial modelling (Stata, R, Python and SQL), his work bridges rigorous empirical research with actionable policy, institutional reform and market innovation.
 
-**Core Research & Practice Domains**
+### Core Research & Practice Domains
 
-**Health & Epidemiology: Population health, health economics and infectious disease modelling, with a primary focus on malaria, trachoma and other vector-borne neglected tropical diseases (NTDs). His work in this area earned him his first grant, awarded by the Royal Society of Tropical Medicine and Hygiene (RSTMH) and funded by the Children's Investment Fund Foundation (CIFF), both based in London.
+* **Health & Epidemiology:** Population health, health economics and infectious disease modelling, with a primary focus on malaria, trachoma and other vector-borne neglected tropical diseases (NTDs). His work in this area earned him his first grant, awarded by the Royal Society of Tropical Medicine and Hygiene (RSTMH) and funded by the Children's Investment Fund Foundation (CIFF), both based in London.
 
-**Monetary Economics & Finance:**
-**→ Quantitative Finance & Corporate Modelling:** Investment banking, investment research, data analytics and dashboards, discounted cash flow valuation, risk analysis, market sizing and financial modelling, with a model portfolio in development covering NYSE/NASDAQ equity analytics, SaaS and startups, integrated manufacturing groups, 13-week cash flow forecasting for SMEs and distressed firms, and fintech and wealth planning tools (multi-country retirement and personal banking allocators).
-**→ Macroeconomic & Monetary Policy:** Pro-poor fiscal reform, public expenditure accountability, single-digit interest rate regimes, inflation and tax policy for industrialisation, and collaborative income-accelerator networks (Collaborism) aimed at reducing unemployment and poverty.
+* **Monetary Economics & Finance:**
+  * **→ Quantitative Finance & Corporate Modelling:** Investment banking, investment research, data analytics and dashboards, discounted cash flow valuation, risk analysis, market sizing and financial modelling, with a model portfolio in development covering NYSE/NASDAQ equity analytics, SaaS and startups, integrated manufacturing groups, 13-week cash flow forecasting for SMEs and distressed firms, and fintech and wealth planning tools (multi-country retirement and personal banking allocators).
+  * **→ Macroeconomic & Monetary Policy:** Pro-poor fiscal reform, public expenditure accountability, single-digit interest rate regimes, inflation and tax policy for industrialisation, and collaborative income-accelerator networks (Collaborism) aimed at reducing unemployment and poverty.
 
-**Agriculture & Climate Resilience:** Empirical analysis of climate-related shocks on agricultural productivity, food security, precision agriculture and sustainable food production systems designed to eradicate rural poverty. The conviction behind this work is simple: "Nobody deserves to be poor and underfed."
+* **Agriculture & Climate Resilience:** Empirical analysis of climate-related shocks on agricultural productivity, food security, precision agriculture and sustainable food production systems designed to eradicate rural poverty. The conviction behind this work is simple: *"Nobody deserves to be poor and underfed."*
 
 Research, in his view, must solve a problem. It should go beyond publication to strengthen institutions, improve lives and inform policy, or lead to a product or market innovation. Guiding all of it is RETIRE, a framework he developed for research that is Rigorous, Evidence-driven, Transparent, Impact-oriented, Reproducible and Ethically responsible.
 
