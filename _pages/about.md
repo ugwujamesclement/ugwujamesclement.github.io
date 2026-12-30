@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<h3 style="margin-top: -15px; margin-bottom: 20px;">Health, Monetary Economics & Finance, and Agriculture (HMFA)</h3>
+<h3 style="margin-top: -5px; margin-bottom: 20px;">Health, Monetary Economics & Finance, and Agriculture (HMFA)</h3>
 
 <div style="text-align: justify;" markdown="1">
   
