@@ -10,7 +10,7 @@ redirect_from:
 
 <div style="text-align: justify;" markdown="1">
   
-Clement Onyekachi Ugwu, preferably called Jamesclement, is an Abuja-based economist, quantitative analyst and early-career interdisciplinary researcher working across Health, Monetary Economics & Finance, and Agriculture. Supported by methodological expertise in applied econometrics (panel-data, time-series and survival analysis), evidence synthesis (systematic reviews and meta-analysis), and statistical, predictive and financial modelling (Stata, R, Python and SQL), his work bridges rigorous empirical research with actionable policy, institutional reform and market innovation.
+Clement Onyekachi Ugwu, preferably called Jamesclement, is a Nigerian economist, quantitative analyst and early-career interdisciplinary researcher working across Health, Monetary Economics & Finance, and Agriculture. Supported by methodological expertise in applied econometrics (panel-data, time-series and survival analysis), evidence synthesis (systematic reviews and meta-analysis), and statistical, predictive and financial modelling (Stata, R, Python and SQL), his work bridges rigorous empirical research with actionable policy, institutional reform and market innovation.
 
 ### Core Research & Practice Domains
 
