@@ -8,10 +8,12 @@ redirect_from:
 
 ### Curriculum Vitae
 
-[Download the full CV, 5 pages (PDF)](/files/Jamesclement_Comprehensive_CV_Website.pdf)
+* [Download the full CV, 3 pages (PDF)](/files/Ugwu_Clement_Resume.Main.pdf)
+* [Research Portfolio](/files/Jamesclement_Research_Portfolio.pdf)
+* [Leadership Portfolio](/files/Jamesclement_Leadership_Portfolio.pdf)
 
-### Domain-Specific CVs (2 pages each)
+### Specialty-based CVs (2 pages each)
 
-- [Health and epidemiology](/files/Jamesclement_Health_CV_Website.pdf)
-- [Agricultural economics](/files/Jamesclement_Agriculture_CV_Website.pdf)
-- [Financial economics](/files/Jamesclement_Finance_CV_Website.pdf)
+- [Health and epidemiology](/files/Ugwu_Clement_Resume.Health.pdf)
+- [Financial and Monetary Economics](/files/Ugwu_Clement_Resume.Finance.pdf)
+- [Agriculture](/files/Ugwu_Clement_Resume.Agriculture.pdf)
